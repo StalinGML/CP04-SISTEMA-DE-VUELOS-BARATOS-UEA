@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CPE04-SISTEMA-DE-VUELOS-BARATOS/1.0.0": {
+        "runtime": {
+          "CPE04-SISTEMA-DE-VUELOS-BARATOS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CPE04-SISTEMA-DE-VUELOS-BARATOS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

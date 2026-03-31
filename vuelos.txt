@@ -1,0 +1,11 @@
+Quito-Guayaquil-50 
+Quito-Cuenca-30 
+Quito-Manta-45 
+Guayaquil-Manta-25 
+Guayaquil-Cuenca-50
+Guayaquil-Galapagos-120 
+Cuenca-Loja-35 
+Loja-Guayaquil-40 
+Manta-Galapagos-110 
+Galapagos-Quito-130 
+Cuenca-Manta-60
